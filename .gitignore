@@ -1,0 +1,8 @@
+# build folder
+build/
+
+# cmake folder
+cmake-build-debug/
+
+# idea
+.idea/
